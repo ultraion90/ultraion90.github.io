@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜同小蓝给gtv_同好交友与兴趣社群_小蓝社区城市活动</title>
+<meta name="description" content="搜同小蓝给gtv是一个同志同好社群与兴趣交友平台，提供城市活动、主题分享、安全指南与会员服务，帮助你在小蓝社区找到合拍的人。">
+<meta name="keywords" content="搜同小蓝给gtv,同好交友,兴趣社群,小蓝社区,城市活动">
+<meta name="theme-color" content="#1f4bd8">
+<link rel="canonical" href="https://www.soutongxiaolan.example/">
+<meta property="og:title" content="搜同小蓝给gtv_同好交友与兴趣社群_小蓝社区城市活动">
+<meta property="og:description" content="搜同小蓝给gtv是一个同志同好社群与兴趣交友平台，提供城市活动、主题分享、安全指南与会员服务。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "搜同小蓝给gtv",
+  "alternateName": "小蓝社区",
+  "url": "https://www.soutongxiaolan.example/",
+  "description": "搜同小蓝给gtv是面向同好人群的交友与兴趣社群平台，提供城市活动、主题分享、安全指南与会员服务。",
+  "foundingDate": "2019-05-20",
+  "areaServed": {
+    "@type": "Country",
+    "name": "中国"
+  },
+  "sameAs": [
+    "https://www.soutongxiaolan.example/community",
+    "https://www.soutongxiaolan.example/events"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4bd8;
+  --brand-dark:#15359c;
+  --brand-light:#e8eeff;
+  --accent:#f2612d;
+  --accent-soft:#fff0e8;
+  --ink:#141b2e;
+  --ink-soft:#4a5570;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,46,.08);
+  --shadow-sm:0 4px 14px rgba(20,27,46,.06);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid #7f9bff;outline-offset:2px;border-radius:6px;}
+::selection{background:#c9d6ff;color:#0f1a3a;}
+
+.container{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* 顶部公告 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#eaf0ff;
+  font-size:.82rem;
+  padding:.45rem 0;
+  text-align:center;
+  letter-spacing:.02em;
+}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.14rem;color:var(--ink);letter-spacing:.01em;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:radial-gradient(circle at 30% 25%,#6f92ff,var(--brand) 55%,var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,75,216,.35);
+  flex:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  width:44px;height:40px;border-radius:10px;font-size:1.15rem;color:var(--ink);
+  align-items:center;justify-content:center;
+}
+.nav-links{
+  display:flex;align-items:center;gap:.2rem;list-style:none;margin:0 0 0 auto;padding:0;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  display:block;padding:.45rem .78rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-soft);font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);}
+.nav-cta{
+  background:var(--accent);color:#fff!important;padding:.5rem 1rem!important;border-radius:10px;
+  box-shadow:0 6px 16px rgba(242,97,45,.28);
+}
+.nav-cta:hover{background:#d94e1e;}
+
+/* 通用标题 */
+.section{padding:4rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-dark);background:var(--brand-light);padding:.28rem .7rem;border-radius:999px;margin-bottom:.8rem;
+  text-transform:uppercase;
+}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.28;margin:.2rem 0 .9rem;letter-spacing:-.01em;}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:0 0 .7rem;}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.45;}
+.lead{color:var(--ink-soft);font-size:1rem;}
+p{margin:0 0 1rem;}
+.muted{color:var(--ink-soft);}
+
+/* Hero */
+.hero{
+  padding:3.2rem 0 3.6rem;
+  background:radial-gradient(1200px 480px at 82% -10%,#dfe7ff 0%,rgba(246,248,253,0) 70%),var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;border-radius:12px;
+  padding:.78rem 1.35rem;font-size:.95rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,75,216,.3);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand-dark);}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.8rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:.5rem;
+}
+.dot-live{width:9px;height:9px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.18);}
+
+/* 卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c4d2ff;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.85rem;
+}
+.card p:last-child{margin-bottom:0;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;}
+.tag{font-size:.75rem;background:#f1f4fc;color:var(--ink-soft);padding:.18rem .6rem;border-radius:999px;border:1px solid var(--line);}
+
+/* 活动列表 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,75,216,.28);}
+.event-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.event-card img{aspect-ratio:16/10;object-fit:cover;}
+.event-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.event-meta{font-size:.8rem;color:var(--brand-dark);font-weight:700;margin-bottom:.4rem;}
+.event-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .75rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#ffe9f0;border-color:#f5b9cd;color:#c9245f;}
+.mini-btn.saved{background:#eaf5ff;border-color:#b6d7f7;color:#1264a3;}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* 文章/资讯 */
+.post-card{display:flex;gap:1rem;padding:1.1rem;}
+.post-thumb{width:120px;flex:none;border-radius:12px;object-fit:cover;aspect-ratio:4/3;}
+.post-body{min-width:0;}
+.post-body h3{font-size:1rem;margin-bottom:.35rem;}
+.post-body p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5rem;}
+.post-meta{font-size:.78rem;color:#8b96ad;display:flex;gap:.6rem;flex-wrap:wrap;}
+.read-more{font-size:.84rem;font-weight:700;color:var(--brand-dark);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.96rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 数据/评价 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{background:#fff;border-radius:var(--radius);padding:1.35rem;border:1px solid var(--line);box-shadow:var(--shadow-sm);}
+.quote p{font-size:.93rem;color:var(--ink-soft);}
+.quote .who{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;}
+.quote .who img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+.quote .who b{font-size:.86rem;display:block;}
+.quote .who span{font-size:.76rem;color:#8b96ad;}
+.stars{color:#f5a623;font-size:.85rem;margin-bottom:.5rem;letter-spacing:.1em;}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#3a63ea);
+  border-radius:24px;padding:2.6rem 2rem;color:#fff;text-align:center;
+  box-shadow:0 18px 44px rgba(31,75,216,.28);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#dbe4ff;max-width:620px;margin-inline:auto;}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark);}
+
+/* 页脚 */
+.site-footer{background:#0f1730;color:#a9b4cf;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#a9b4cf;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#141b2e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,23,48,.55);display:none;place-items:center;z-index:150;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;font-size:1.15rem;}
+.modal input,.modal textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.92rem;font-family:inherit;
+  margin-bottom:.8rem;background:#fafbff;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);background:#fff;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,75,216,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;
+    padding:.6rem 1rem 1rem;gap:.25rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;font-size:1rem;}
+  .nav-cta{text-align:center;margin-top:.4rem;}
+  .site-header{position:sticky;}
+  .section{padding:2.8rem 0;}
+  .grid-3,.grid-2,.grid-4,.quote-grid{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-badge{left:10px;bottom:12px;}
+  .post-card{flex-direction:column;}
+  .post-thumb{width:100%;aspect-ratio:16/9;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{padding:2rem 1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">搜同小蓝给gtv · 2026 冬季城市同好活动季开启，欢迎参与线下主题沙龙</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="搜同小蓝给gtv 首页">
+      <span class="logo-mark">蓝</span>
+      <span>搜同小蓝给gtv</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#community">社群生态</a></li>
+      <li><a href="#events">城市活动</a></li>
+      <li><a href="#insights">同好观察</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join" class="nav-cta">加入小蓝</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">同好社群 · 兴趣交友</span>
+        <h1>搜同小蓝给gtv，让同好相遇变成一件自然的事</h1>
+        <p class="lead">搜同小蓝给gtv关注的是“聊得来”这件事：以兴趣为入口，以城市为舞台，用小蓝社区的会员体系、主题活动与安全指南，帮助每一位同好在真实场景里建立长久、可信任的连接。我们不追求数量的堆叠，只在意每次相遇的质量。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">浏览本周活动</a>
+          <a class="btn btn-ghost" href="#community">了解社群结构</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>32</b><span>覆盖城市</span></div>
+          <div class="stat"><b>180+</b><span>年度主题场次</span></div>
+          <div class="stat"><b>96%</b><span>活动满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="搜同小蓝给gtv 社群成员在城市咖啡馆参加主题沙龙的场景" loading="lazy" width="900" height="640">
+        <div class="hero-badge"><span class="dot-live"></span>本周 12 场活动报名中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2>为什么叫“搜同小蓝给gtv”</h2>
+        <p class="lead">“搜同”代表搜索与认同，“小蓝”是社区成员之间的互称，“gtv”则是我们坚持的三个关键词：真实、温度、连接。品牌由一群长期参与社群运营的志愿者发起，从最初的一个城市读书角，发展成今天的跨城同好平台。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔍</div>
+          <h3>搜同：按兴趣精准匹配</h3>
+          <p>每个人的偏好都不一样。小蓝社区用标签化兴趣画像代替笼统的分类，把摄影、桌游、徒步、独立音乐、语言交换等细分爱好放到同一套推荐逻辑里，让你更容易遇见同频的人。</p>
+          <div class="tag-row"><span class="tag">兴趣标签</span><span class="tag">匹配逻辑</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💙</div>
+          <h3>小蓝：有温度的社区语言</h3>
+          <p>在搜同小蓝给gtv，成员互称“小蓝”。称呼背后是一整套社区约定：尊重边界、拒绝骚扰、倡导公开透明的交流节奏。让新成员从第一次发言起就知道，这里允许慢热，也欢迎主动。</p>
+          <div class="tag-row"><span class="tag">社区公约</span><span class="tag">友好交流</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <h3>gtv：真实、温度、连接</h3>
+          <p>我们相信线上关系需要有落点。gtv 的线下机制把群聊里的好感转化为可延续的共同经历：一场放映会、一次城市漫步、一个持续四周的共读计划，都让关系有具体载体。</p>
+          <div class="tag-row"><span class="tag">线下落地</span><span class="tag">共同经历</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社群生态 -->
+  <section class="section" id="community" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">社群生态</span>
+        <h2>搜同小蓝给gtv 的四层社群结构</h2>
+        <p class="lead">为了避免社区变成无序的信息流，搜同小蓝给gtv把成员关系划分成四层，从公共讨论到深度小组，每一层都有清晰的参与方式和边界说明。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <h3>① 公共话题区</h3>
+          <p>面向所有成员开放，讨论城市生活、影视、音乐与日常困惑。新手先在这里熟悉社区的语气与节奏。</p>
+        </article>
+        <article class="card">
+          <h3>② 兴趣小组</h3>
+          <p>由成员自荐组长发起，按爱好细分，人数通常控制在 30 人以内，保证每人都有被看见的机会。</p>
+        </article>
+        <article class="card">
+          <h3>③ 城市同城会</h3>
+          <p>以城市为单位的线下活动组织，负责场地协调、安全检查与活动复盘，是小蓝社区最活跃的一层。</p>
+        </article>
+        <article class="card">
+          <h3>④ 深度伙伴计划</h3>
+          <p>面向希望建立长期关系的小蓝，提供一对一匹配与月度陪伴机制，全程尊重双方自愿原则。</p>
+        </article>
+      </div>
+      <div style="margin-top:2rem;" class="grid-2">
+        <div class="card">
+          <h3>成员安全与边界</h3>
+          <p>搜同小蓝给gtv 对所有线下活动执行统一的《小蓝安全守则》：活动前公布集合地点与联系人，活动中不强制参与任何环节，活动后提供匿名反馈通道。成员可随时退出而不需要额外解释，这一条被写进了社区的基础规则。</p>
+        </div>
+        <div class="card">
+          <h3>志愿者成长机制</h3>
+          <p>社区运营由志愿者承担，从活动记录、摄影到现场协调都有对应岗位。小蓝社区为志愿者提供月度培训与跨城交流机会，让“付出”本身也能成为一段值得讲述的经历。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市活动 -->
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">城市活动</span>
+        <h2>本周可报名的小蓝同好活动</h2>
+        <p class="lead">点击标签筛选你想参加的类型，也可以为感兴趣的活动点赞或收藏，方便活动开始前收到提醒。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="活动类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="观影">观影</button>
+        <button class="chip" data-filter="户外">户外</button>
+        <button class="chip" data-filter="读书">读书</button>
+        <button class="chip" data-filter="桌游">桌游</button>
+      </div>
+
+      <div class="grid-3" id="eventGrid">
+        <article class="card event-card" data-type="观影">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="小蓝社区主题电影放映会现场观众专注观看的画面" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">上海 · 12月6日 19:00</div>
+            <h3>冬季主题放映会：独立短片七部</h3>
+            <p class="muted">在社区放映厅连续播放七部独立短片，映后设 30 分钟自由讨论，欢迎带着你的观影笔记来。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="86">👍 <span>86</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="户外">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=70" alt="搜同小蓝给gtv 户外徒步小组成员沿城市绿道行走的合影" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">杭州 · 12月7日 09:30</div>
+            <h3>城市绿道轻徒步 8 公里</h3>
+            <p class="muted">沿西溪湿地外围绿道行走，全程平缓，中途设两处休息点，适合第一次参加线下活动的小蓝。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="142">👍 <span>142</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="读书">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="小蓝读书会在木质长桌上摆放的书籍与茶杯" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">北京 · 12月8日 14:00</div>
+            <h3>共读计划：城市与孤独</h3>
+            <p class="muted">围绕城市生活主题选读三篇散文，现场分为四个小组交换阅读感受，最后由领读人做整体梳理。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="97">👍 <span>97</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="桌游">
+          <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=700&q=70" alt="同好们在桌上进行策略桌游活动的场景" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">成都 · 12月9日 19:30</div>
+            <h3>轻策略桌游夜：四桌同开</h3>
+            <p class="muted">四款规则友好的轻策略桌游同时开桌，每桌配备一位引导员，新手也可以在两分钟内上手。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="118">👍 <span>118</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="观影">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="搜同小蓝给gtv 成员在小型影院参加影后交流" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">广州 · 12月10日 20:00</div>
+            <h3>经典重映：影后交流专场</h3>
+            <p class="muted">重映一部近年口碑回升的旧作，邀请影迷成员分享各自的观影视角，讨论区提供纸质笔记卡。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="64">👍 <span>64</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card event-card" data-type="户外">
+          <img src="https://images.unsplash.com/photo-1504450874802-0ba2bcd9b5ae?auto=format&fit=crop&w=700&q=70" alt="小蓝社区摄影同好在城市街头进行扫街拍摄" loading="lazy" width="700" height="437">
+          <div class="event-body">
+            <div class="event-meta">南京 · 12月12日 15:00</div>
+            <h3>城市扫街摄影同补计划</h3>
+            <p class="muted">三人一组分头拍摄，两小时后汇合互相选片。手机与相机都欢迎，重点在于观察方式而非器材。</p>
+            <div class="event-actions">
+              <button class="mini-btn like-btn" data-count="156">👍 <span>156</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="eventEmpty">当前分类下暂无活动，换一个标签看看。</div>
+    </div>
+  </section>
+
+  <!-- 同好观察 -->
+  <section class="section" id="insights" style="background:linear-gradient(180deg,#fff,var(--bg));">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">同好观察</span>
+        <h2>搜同小蓝给gtv 的内容精选</h2>
+        <p class="lead">来自小蓝社区的观察、指南与经验分享，帮助你在参与之前更了解这个群体正在讨论什么。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card post-card">
+          <img class="post-thumb" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" alt="小蓝在咖啡馆里围桌讨论社群活动的照片" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3>第一次参加线下活动，如何自然开场</h3>
+            <p>很多新成员担心“无话可说”。其实社区活动通常设计了破冰环节，你只需要准备一个简单的自我介绍和一段近期经历。</p>
+            <div class="post-meta"><span>社群指南</span><span>2026-12-01</span></div>
+          </div>
+        </article>
+        <article class="card post-card">
+          <img class="post-thumb" src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=400&q=70" alt="两名小蓝社区成员在户外长椅上交谈" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3>如何判断一段同好关系是否值得继续</h3>
+            <p>关系的推进应当双向且透明。我们整理了三条来自老成员的判断标准，帮助你更从容地面对不确定。</p>
+            <div class="post-meta"><span>关系观察</span><span>2026-11-27</span></div>
+          </div>
+        </article>
+        <article class="card post-card">
+          <img class="post-thumb" src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=400&q=70" alt="志愿者正在整理搜同小蓝给gtv 活动签到物料" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3>一场活动背后：志愿者的一天</h3>
+            <p>从场地踩点到物料清点，从签到核验到散场复盘，我们把志愿者在活动当天的完整流程记录下来。</p>
+            <div class="post-meta"><span>社区故事</span><span>2026-11-20</span></div>
+          </div>
+        </article>
+        <article class="card post-card">
+          <img class="post-thumb" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=70" alt="小蓝社区成员在明亮空间进行小组分享" loading="lazy" width="400" height="300">
+          <div class="post-body">
+            <h3>城市活动为什么坚持小规模</h3>
+            <p>人数越多，个体被看见的概率越低。小蓝社区倾向于把单场控制在 20 人上下，用规模换取交流质量。</p>
+            <div class="post-meta"><span>运营笔记</span><span>2026-11-14</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">成员声音</span>
+        <h2>小蓝们怎么说</h2>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>“来之前我以为自己会一直坐在角落，结果第一场读书会就认识了三个人。搜同小蓝给gtv 的节奏很舒服，没人会催着你表现。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=70" alt="小蓝社区成员阿澈的头像" loading="lazy" width="100" height="100">
+            <div><b>阿澈</b><span>上海 · 入会 2 年</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>“最喜欢的是活动结束后的复盘环节，大家会把当天的感受写下来，那种被认真对待的感觉很难在别的地方遇到。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="小蓝社区成员子航的头像" loading="lazy" width="100" height="100">
+            <div><b>子航</b><span>成都 · 入会 1 年</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars" aria-label="四星半好评">★★★★☆</div>
+          <p>“线下活动组织得很细致，安全守则也写得清楚。唯一希望的是周末场次能再多一些，抢名额确实有点紧张。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=70" alt="小蓝社区成员南岸的头像" loading="lazy" width="100" height="100">
+            <div><b>南岸</b><span>杭州 · 入会 3 年</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于搜同小蓝给gtv，你可能想问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">加入搜同小蓝给gtv 需要什么条件？<span class="plus">+</span></button>
+          <div class="faq-a">年满 18 周岁并认同社区公约即可。注册后先进入公共话题区熟悉环境，完成一次自我介绍后可申请兴趣小组与城市活动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下活动的费用如何计算？<span class="plus">+</span></button>
+          <div class="faq-a">大多数活动仅收取场地均摊成本，具体金额会在活动页提前公示。志愿者不从中获取报酬，账目会随活动复盘一并公开。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果活动中感到不适该怎么办？<span class="plus">+</span></button>
+          <div class="faq-a">你可以直接向现场引导员说明并随时离场，无需给出理由。事后也可通过匿名反馈通道提交情况，社区会在此基础上调整活动安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小蓝社区会收集哪些个人信息？<span class="plus">+</span></button>
+          <div class="faq-a">仅收集维持社区运营所必需的信息，例如昵称、城市与兴趣标签。详细的隐私条款可在会员中心查阅，你可以随时申请导出或删除。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把你的兴趣，交给对的人</h2>
+        <p>在搜同小蓝给gtv 找到属于你的小蓝圈。填写投稿或报名信息，我们会根据你的城市与爱好推荐第一场适合的活动。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-ghost" id="openJoin">立即报名</button>
+          <a class="btn btn-primary" href="#events">先看看活动</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>搜同小蓝给gtv</h4>
+        <p style="font-size:.88rem;margin-bottom:0;">面向同好人群的交友与兴趣社群平台，以搜同小蓝给gtv 为名，提供城市活动、主题分享、安全指南与会员服务，让每一次相遇都有具体的落点。</p>
+      </div>
+      <div>
+        <h4>社区入口</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#community">社群生态</a></li>
+          <li><a href="#events">城市活动</a></li>
+          <li><a href="#insights">同好观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">会员报名</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">志愿者申请</a></li>
+          <li><a href="#events">活动日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@soutongxiaolan.example</li>
+          <li>服务时间：周一至周日 10:00–20:00</li>
+          <li>办公城市：上海 · 杭州 · 成都</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 搜同小蓝给gtv 小蓝社区 版权所有</span>
+      <span>本页面内容为品牌展示与活动说明，请理性参与社交活动</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">报名成为小蓝</h3>
+    <p class="muted" style="font-size:.9rem;">填写后我们会根据你的城市与兴趣，推荐第一场适合的搜同小蓝给gtv 活动。</p>
+    <input type="text" id="joinName" placeholder="你的昵称" aria-label="昵称">
+    <input type="text" id="joinCity" placeholder="所在城市（如 上海）" aria-label="所在城市">
+    <textarea id="joinNote" rows="3" placeholder="想参加哪类活动？例如：读书、桌游、徒步" aria-label="活动偏好"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeJoin">取消</button>
+      <button class="btn btn-primary" id="submitJoin">提交报名</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 活动标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var eventGrid = document.getElementById('eventGrid');
+  var eventEmpty = document.getElementById('eventEmpty');
+  var cards = Array.prototype.slice.call(eventGrid.querySelectorAll('.event-card'));
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = (f === 'all' || card.getAttribute('data-type') === f);
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    eventEmpty.style.display = visible === 0 ? 'block' : 'none';
+  });
+
+  /* 点赞 */
+  eventGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该活动，开始前会提醒你' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 报名弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var submitJoin = document.getElementById('submitJoin');
+
+  openJoin.addEventListener('click', function(){
+    joinModal.classList.add('show');
+    document.getElementById('joinName').focus();
+  });
+  closeJoin.addEventListener('click', function(){ joinModal.classList.remove('show'); });
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) joinModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') joinModal.classList.remove('show');
+  });
+  submitJoin.addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var city = document.getElementById('joinCity').value.trim();
+    if(!name || !city){
+      showToast('请填写昵称和所在城市');
+      return;
+    }
+    joinModal.classList.remove('show');
+    showToast('报名已提交，' + name + '，我们会在 24 小时内联系你');
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinCity').value = '';
+    document.getElementById('joinNote').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
